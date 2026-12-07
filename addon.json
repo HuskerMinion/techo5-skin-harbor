@@ -1,0 +1,10 @@
+{
+  "id": "techo5-skin-harbor",
+  "version": "0.1.0",
+  "command": ["techo5-skin-harbor"],
+  "ports": [],
+  "root": false,
+  "memory_mb": 32,
+  "api": 1,
+  "capabilities": ["screen.skin"]
+}
