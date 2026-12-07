@@ -2,7 +2,7 @@
 
 A TECHO5 add-on that adds **Harbor** to the Screen skin choices: deep slate water at dusk behind the
 screen, cards like wet stone with a brass edge, and pale words that read easily from across a room.
-It is listed as "Harbor (Harbor skin)" after the built-in skins.
+It is listed after the built-in skins, by its name and the add-on's: "Harbor (add-on name)".
 
 It paints its picture once when it starts and hands the skin to the device. Nothing of the add-on runs
 while the screen is drawn, it sees nothing on the screen, and it writes nothing to storage. While it
