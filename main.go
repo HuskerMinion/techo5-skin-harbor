@@ -86,7 +86,7 @@ const pack = `{
     "on": "#e0b45c"
   },
   "font": "inter",
-  "card": { "radius": 18, "outline": 1, "fill": "gradient", "gradient": "#122230" },
+  "card": { "radius": 18, "outline": 1, "fill": "gradient", "gradient": "#122230", "blur": 0.7 },
   "on": { "style": "outline" },
   "background": { "kind": "image", "image": "water.jpg" }
 }`
