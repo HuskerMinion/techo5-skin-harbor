@@ -27,8 +27,15 @@ go run ./cmd/techo5-addon-fake -manifest ../../techo5-skin-harbor/addon.json -pn
 ## Build
 
 ```
-CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags "-s -w" -o techo5-skin-harbor-arm64 .
-CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build -trimpath -ldflags "-s -w" -o techo5-skin-harbor-arm .
+./build.sh
+```
+
+It builds `bin/techo5-skin-harbor-arm` (every Echo Show) and `bin/techo5-skin-harbor-arm64` (the
+boards with a 64-bit kernel), static with no cgo. Each release's files are built by GitHub Actions and
+attested; check one with:
+
+```
+gh attestation verify techo5-skin-harbor-arm --repo HuskerMinion/techo5-skin-harbor --source-ref refs/tags/<tag>
 ```
 
 ## License
